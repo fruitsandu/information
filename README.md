@@ -21,10 +21,9 @@ WindowsPCやandroidスマホのホーム画面にアイコンを追加して、�
 ---
 
 ## 🛠 使用技術（Tech Stack）
-- **JavaScript**
 - **Next.js**
 - **Vercel**（ビルド・デプロイ）
-- **Supabase**（バックエンド / データベース）
+- **Supabase**（データベース）
 - **Stripe**（決済）
 - **PWA（Progressive Web App）**
 
