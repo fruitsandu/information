@@ -1,5 +1,5 @@
 # とある路地裏のアプリが美味しいお店　FruitsAndU（フルーツサンドゥ）🍎🍇🍊
-🌐 **公開サイト:** https://fruitsandu.vercel.app/
+🌐 **公開サイト:** [https://www.fruitsandu.com/](https://www.fruitsandu.com/)
 
 　本サイト「FruitsAndU」は、個人が運営する自作アプリを提供するサービスです。
 　皆さまにお試しいただければ嬉しく思います。
